@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "PKDM Trading",
+    "slug": "pkdm-trading",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "pkdmtrading",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "backgroundColor": "#05070D"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#05070D"
+      }
+    },
+    "web": {},
+    "plugins": [
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#05070D",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 200,
+          "resizeMode": "contain"
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "ebf068d6-bbe9-4277-a019-64d43bf63014"
+      }
+    }
+  }
+}
